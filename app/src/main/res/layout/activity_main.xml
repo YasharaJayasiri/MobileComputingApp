@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mobile Computing"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:paddingBottom="16dp" />
+
+        <!-- First Image -->
+        <ImageView
+            android:id="@+id/mobileImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/mobile" />
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/descriptionText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mobile computing refers to the use of portable devices such as smartphones and tablets with wireless networks to access data and services anytime, anywhere."
+            android:textSize="16sp"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp" />
+
+        <!-- Second Image -->
+        <ImageView
+            android:id="@+id/mobileImage2"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/mobile2"
+            android:paddingBottom="16dp" />
+
+        <!-- Button 1 -->
+        <Button
+            android:id="@+id/learnMoreButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Learn More"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Button 2 -->
+        <Button
+            android:id="@+id/applicationsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Applications"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Button 3 -->
+        <Button
+            android:id="@+id/advantagesButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Advantages" />
+
+    </LinearLayout>
+
+</ScrollView>
